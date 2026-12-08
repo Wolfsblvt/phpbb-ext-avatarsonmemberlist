@@ -1,32 +1,22 @@
 {
-	"name": "wolfsblvt/avatarsonmemberlist",
-	"type": "phpbb-extension",
-	"description": "Shows user avatars on memberlist.",
-	"homepage": "http://pinkes-forum.de/dev/find.php?ext=avatarsonmemberlist",
-	"version": "1.0.3",
-	"time": "2015-01-02",
-	"keywords": ["phpbb", "extension", "avatarsonmemberlist", "viewtopic", "unread"],
-	"license": "GPL-2.0",
-	"authors": [
-		{
-			"name": "Wolfsblvt",
-			"homepage": "http://www.pinkes-forum.de/",
-			"email": "wolfsblvt@gmx.de",
-			"role": "Developer"
-		}
-	],
-	"require": {
-		"php": ">=5.4.0"
-	},
-	"extra": {
-		"display-name": "Avatars on Memberlist",
-		"soft-require": {
-			"phpbb/phpbb": ">=3.1.0,<3.2.*@dev"
-		},
-		"version-check": {
-			"host": "pinkes-forum.de",
-			"directory": "/dev/avatarsonmemberlist",
-			"filename": "version.json"
-		}
-	}
+    "name": "wolfsblvt/avatarsonmemberlist",
+    "type": "phpbb-extension",
+    "description": "Displays member avatars in the member list.",
+    "version": "2.0.0-dev",
+    "license": "GPL-2.0-only",
+    "authors": [
+        {
+            "name": "Wolfsblvt",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": ">=7.1.3"
+    },
+    "extra": {
+        "display-name": "Avatars on Memberlist",
+        "soft-require": {
+            "phpbb/phpbb": ">=3.3.16,<3.4.0@dev"
+        }
+    }
 }
