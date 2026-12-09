@@ -1,11 +1,17 @@
+/* A fixed-width box keeps usernames aligned whatever shape the avatar has. */
 .memberlist-avatar {
     display: inline-flex;
+    justify-content: center;
     align-items: center;
+    width: 24px;
     margin-right: 0.4em;
     vertical-align: middle;
 }
 
+/* "auto" overrides the img width/height attributes, so the picture keeps its own proportions. */
 .memberlist-avatar img {
+    width: auto;
+    height: auto;
     max-width: 24px;
     max-height: 24px;
 }

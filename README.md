@@ -4,7 +4,7 @@
 [![phpBB 3.3.16 or later, 3.3.x](https://img.shields.io/badge/phpBB-3.3.16%2B%20(3.3.x)-0076b1)](composer.json)
 [![PHP 7.1.3 or later](https://img.shields.io/badge/PHP-7.1.3%2B-777bb4)](composer.json)
 
-Shows each member's avatar next to their name in the phpBB member list, so you can recognise people at a glance. It is a small template and style extension: no settings, no database changes, no core edits.
+Shows each member's avatar next to their name in the phpBB member list, so you can recognise people at a glance. It is small: no settings, no database changes, no core edits.
 
 ![Member list with a small avatar before the names of members who have one](docs/assets/readme/member-list.png)
 
@@ -25,12 +25,12 @@ If the board still has the phpBB 3.1 version of this extension, first disable it
 1. Copy this repository's contents to `ext/wolfsblvt/avatarsonmemberlist` in your board.
 2. In the administration panel open **Customise → Manage extensions** and enable **Avatars on Memberlist**.
 
-Open the member list. Members with an avatar now have a small copy of it before their name.
+Open the member list. Members with an avatar now have a small copy of it before their name, in its own proportions. Anyone who has turned off **Display avatars** in their preferences sees the list without them.
+
+If you replace the files of an installed copy, purge the board's cache afterwards.
 
 ## Known limits
 
-- Avatars that are not square are squeezed into a square.
-- A member who has turned off **Display avatars** in their preferences still sees them in the member list.
 - Members without an avatar get no placeholder.
 - The team page does not show avatars.
 - The 3.1 version's enlarge-on-hover, placeholder image and subsilver2 support are not part of this version.
